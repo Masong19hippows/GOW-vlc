@@ -2,7 +2,13 @@
 
 This dockerfile builds a container to be used with game-on-whales using the VLC package.
 
-Run:
+Image for wolf config:
+
+```bash
+ghcr.io/masong19hippows/gow-vlc:latest
+```
+
+Local build:
 
 ```bash
 docker build -t gow/vlc .
