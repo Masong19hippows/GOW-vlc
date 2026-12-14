@@ -8,16 +8,11 @@ jobs:
 
   build:
     runs-on: ubuntu-latest
-    permissions:
-      contents: read
-      packages: write
-      id-token: write
-      
     steps:
     - name: checkout
       uses: actions/checkout@v4
     - name: build and push image
       run: |
-        docker login --username masong19hippows --password ${{ secrets.GITHUB_TOKEN }} ghcr.io
+        docker login --username masong19hippows --password ${{ secrets.GH_PAT }} ghcr.io
         docker build . -t ghcr.io/masong19hippows/gow-vlc:latest
         docker push ghcr.io/masong19hippows/gow-vlc:latest
