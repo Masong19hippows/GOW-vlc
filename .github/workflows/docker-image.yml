@@ -15,6 +15,6 @@ jobs:
       uses: actions/checkout@v4
     - name: build and push image
       run: |
-        docker login --username masong19hippows --password ${{ secrets.GITHUB_TOKEN }} ghcr.io
+        docker login --username masong19hippows --password ${{ secrets.GH_PAT }} ghcr.io
         docker build . -t ghrc.io/Masong19hippows/gow-vlc:latest
         docker push ghrc.io/Masong19hippows/gow-vlc:latest
