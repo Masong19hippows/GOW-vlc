@@ -16,5 +16,5 @@ jobs:
     - name: build and push image
       run:
         docker login --username masong19hippows --password ${{ secrets.GITHUB_TOKEN }} ghcr.io
-        docker build . --file Dockerfile -t ghrc.io/masong19hippows/gow-vlc:latest
+        docker build . -t ghrc.io/masong19hippows/gow-vlc:latest
         docker push ghrc.io/masong19hippows/gow-vlc:latest
