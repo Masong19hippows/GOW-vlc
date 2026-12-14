@@ -5,15 +5,16 @@ ARG BASE_APP_IMAGE=ghcr.io/games-on-whales/base-app:fedora
 FROM ${BASE_APP_IMAGE}
 
 ARG PREQ=" \
-    https://download1.rpmfusion.org/free/fedora/rpmfusion-free-release-$(rpm -E %fedora).noarch.rpm \
-    https://download1.rpmfusion.org/nonfree/fedora/rpmfusion-nonfree-release-$(rpm -E %fedora).noarch.rpm \
+    https://download1.rpmfusion.org/free/fedora/rpmfusion-free-release-${FEDORA_VERSION}.noarch.rpm \
+    https://download1.rpmfusion.org/nonfree/fedora/rpmfusion-nonfree-release-${FEDORA_VERSION}.noarch.rpm \
 "
 
 ARG REQUIRED_PACKAGES=" \
     vlc \
 "
 
-RUN dnf install -y $PREQ && \
+RUN FEDORA_VERSION=$(rpm -E %fedora) && \
+    dnf install -y $PREQ && \
     dnf install -y $REQUIRED_PACKAGES && \
     dnf clean all
 
