@@ -25,7 +25,7 @@ Recomended wolf config:
 ````bash
         [[profiles.apps]]
         icon_png_path = 'icons/playstation.png'
-        title = 'Remote Play'
+        title = 'VLC'
 
         [profiles.apps.runner]
         base_create_json = '''{
