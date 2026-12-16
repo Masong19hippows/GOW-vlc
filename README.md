@@ -39,7 +39,7 @@ Recomended wolf config:
 '''
         devices = [ '<YOURDEVICE>:<YOURDEVICE>' ]
         env = [ 'RUN_SWAY=1', 'VLC_URL=<YOUR URL>', 'VLC_STARTUP_FLAGS=--fullscreen --qt-minimal-view', 'GOW_REQUIRED_DEVICES=/dev/input/* /dev/dri/* /dev/nvidia*' ]
-        image = 'ghcr.io/masong19hippows/gow-chiaki:latest'
+        image = 'ghcr.io/masong19hippows/gow-vlc:latest'
         mounts = [ '/mnt/share/local:/mnt/share/local', '/home/mason/doc/wolf/wolf/swayconfig:/cfg/sway/config' ]
         name = 'WolfChiaki'
         ports = []
